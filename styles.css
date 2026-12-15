@@ -1,0 +1,75 @@
+:root {
+  --bg: #f8f3eb;
+  --card: #ffffff;
+  --ink: #241e1a;
+  --muted: #665b52;
+  --accent: #b84b24;
+  --border: #e3d6c5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+.studio {
+  max-width: 960px;
+  width: 100%;
+  text-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 2.25rem 1.5rem;
+  box-shadow: 0 16px 38px rgba(36, 30, 26, 0.06);
+}
+.eyebrow { margin: 0 0 0.4rem; color: var(--accent); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+h1 { font-family: Georgia, serif; margin: 0 0 0.5rem; font-size: 2.2rem; }
+.hint { margin: 0 0 1.4rem; color: var(--muted); }
+.recorder-bar { display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1.75rem; }
+.ctrl-btn {
+  padding: 0.6rem 1.15rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #f5ede2;
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+}
+.ctrl-btn.recording { background: var(--accent); color: #fff; border-color: var(--accent); }
+.ctrl-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.pad-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 0.9rem;
+}
+.drum {
+  height: 132px;
+  border: 3px solid var(--border);
+  border-radius: 16px;
+  background-color: #fbf7f1;
+  background-position: center;
+  background-size: cover;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, border-color 0.08s ease;
+}
+.drum span { font-size: 2.4rem; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.drum small { font-size: 0.8rem; font-weight: 600; margin-top: 0.25rem; }
+.drum.pressed { transform: scale(0.95); border-color: var(--accent); box-shadow: 0 0 0 4px rgba(184, 75, 36, 0.22); }
+.w { background-image: url("./images/tom1.png"); }
+.a { background-image: url("./images/tom2.png"); }
+.s { background-image: url("./images/tom3.png"); }
+.d { background-image: url("./images/tom4.png"); }
+.j { background-image: url("./images/snare.png"); }
+.k { background-image: url("./images/crash.png"); }
+.l { background-image: url("./images/kick.png"); }

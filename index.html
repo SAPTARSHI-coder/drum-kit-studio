@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drum Kit Studio — Keyboard & Beat Recorder</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="studio">
+    <p class="eyebrow">Section 18 · Event Listeners &amp; Audio Engine</p>
+    <h1>Drum Kit Studio</h1>
+    <p class="hint">Click pads or press keys <strong>W A S D J K L</strong>. Record a beat and play it back.</p>
+
+    <div class="recorder-bar">
+      <button id="recordBtn" type="button" class="ctrl-btn">Start Recording</button>
+      <button id="playBtn" type="button" class="ctrl-btn" disabled>Replay Beat (0 hits)</button>
+      <button id="clearBtn" type="button" class="ctrl-btn">Clear</button>
+    </div>
+
+    <section class="pad-grid" aria-label="Drum pads">
+      <button class="drum w" data-key="w"><span>w</span><small>Tom 1</small></button>
+      <button class="drum a" data-key="a"><span>a</span><small>Tom 2</small></button>
+      <button class="drum s" data-key="s"><span>s</span><small>Tom 3</small></button>
+      <button class="drum d" data-key="d"><span>d</span><small>Tom 4</small></button>
+      <button class="drum j" data-key="j"><span>j</span><small>Snare</small></button>
+      <button class="drum k" data-key="k"><span>k</span><small>Crash</small></button>
+      <button class="drum l" data-key="l"><span>l</span><small>Kick</small></button>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
